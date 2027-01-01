@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.0.44](https://github.com/cloudquery/plugin-pb-javascript/compare/v0.0.43...v0.0.44) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Update pnpm to v12.23.0 ([#183](https://github.com/cloudquery/plugin-pb-javascript/issues/183)) ([12ce0bb](https://github.com/cloudquery/plugin-pb-javascript/commit/12ce0bb04fbc9660f8ba063f24e80d6a4d418a40))
+* **deps:** Update pnpm to v12.30.1 ([#188](https://github.com/cloudquery/plugin-pb-javascript/issues/188)) ([b4dd7e6](https://github.com/cloudquery/plugin-pb-javascript/commit/b4dd7e6387d5dc67032febc5200f9a818035facf))
+* **deps:** Update pnpm to v12.31.0 ([#189](https://github.com/cloudquery/plugin-pb-javascript/issues/189)) ([31aeb25](https://github.com/cloudquery/plugin-pb-javascript/commit/31aeb25ca6b81ce112a44721b0d8c7595ffc6d26))
+
 ## [0.0.43](https://github.com/cloudquery/plugin-pb-javascript/compare/v0.0.42...v0.0.43) (2026-11-02)
 
 
